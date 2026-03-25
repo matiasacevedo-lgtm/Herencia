@@ -9,5 +9,21 @@ package Modelo;
  * @author matias.acevedo
  */
 public class Empleado {
+    protected String Nombre;
+    protected double SalarioBase;
+
+    public Empleado(String Nombre, double SalarioBase) {
+        this.Nombre = Nombre;
+        this.SalarioBase = SalarioBase;
+    }
+    
+    public double calcularPago(){
+        return SalarioBase;
+    }
+
+    public String getNombre() {
+        return Nombre;
+    }
     
 }
+

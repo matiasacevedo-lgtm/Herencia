@@ -9,5 +9,4 @@ package Controlador;
  * @author matias.acevedo
  */
 public class ControladorNomina {
-    
 }
