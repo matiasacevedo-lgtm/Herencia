@@ -8,6 +8,16 @@ package Modelo;
  *
  * @author matias.acevedo
  */
-public class Gerente {
+public class Gerente extends Empleado {
+    private double bono;
+
+    public Gerente(double bono, String Nombre, double SalarioBase) {
+        super(Nombre, SalarioBase);
+        this.bono = bono;
+    }
+    @Override
+    public double calcularPago(){
+        return SalarioBase + bono;
+    }
     
 }
