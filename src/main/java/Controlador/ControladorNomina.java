@@ -34,15 +34,17 @@ public class ControladorNomina {
         return null;
 
     }
-    public Empleado buscar(int indice){
-    if(indice>=0 && indice <listaEmpleados.size()){
-        return listaEmpleados.get(indice);
-       
-    }
+
+    public Empleado buscar(int indice) {
+        if (indice >= 0 && indice < listaEmpleados.size()) {
+            return listaEmpleados.get(indice);
+
+        }
         return null;
     }
-    public ArrayList<Empleado> obtenerLista(){
+
+    public ArrayList<Empleado> obtenerLista() {
         return listaEmpleados;
     }
-    
+
 }
